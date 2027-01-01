@@ -1,21 +1,21 @@
 {
- "version": "1.8",
- "note": "Schwierigkeit Leicht, Normal, Schwer und Hardcore, jederzeit umstellbar. Das Spiel aktualisiert sich ab jetzt selbst.",
+ "version": "1.9",
+ "note": "Test-Update: Die Versionsnummer steht jetzt im Hauptmenü",
  "files": {
   "android": {
-   "file": "1.8/LetzteSchicht.apk",
+   "file": "1.9/LetzteSchicht.apk",
    "size": 13219572,
-   "sha256": "ee01eb34f199070c15f2d7915ac5111a734e9869407a17051be17b0b4c7fa25e"
+   "sha256": "f5424091255f10b308a2f65e86599d80b11d63be486d4eab91468a9013fae339"
   },
   "windows": {
-   "file": "1.8/LetzteSchicht.exe",
+   "file": "1.9/LetzteSchicht.exe",
    "size": 27265024,
-   "sha256": "1b22f3eab19a1dbf1e3cc616d709a93da5bd9fd8c531df531fc6a5a1e856fd2e"
+   "sha256": "c0b80f5cb4526e3b0a5a56cfd67392e17ad7a711aeb6f2e3d6a07ce03157abbb"
   },
   "linux": {
-   "file": "1.8/LetzteSchicht-Linux.tar.gz",
-   "size": 13324081,
-   "sha256": "b53c9fa960628b3dc3c57a2f4b5d2af1aea3917717c5225960c76c7494c3b07b"
+   "file": "1.9/LetzteSchicht-Linux.tar.gz",
+   "size": 13324009,
+   "sha256": "82c78b1052442cd1475b0cf858771e5662d78395aa48d8d0bfa9af363e8a2a3b"
   }
  }
 }
