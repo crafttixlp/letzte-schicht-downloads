@@ -1,0 +1,21 @@
+{
+ "version": "1.8",
+ "note": "Schwierigkeit Leicht, Normal, Schwer und Hardcore, jederzeit umstellbar. Das Spiel aktualisiert sich ab jetzt selbst.",
+ "files": {
+  "android": {
+   "file": "1.8/LetzteSchicht.apk",
+   "size": 13219572,
+   "sha256": "ee01eb34f199070c15f2d7915ac5111a734e9869407a17051be17b0b4c7fa25e"
+  },
+  "windows": {
+   "file": "1.8/LetzteSchicht.exe",
+   "size": 27265024,
+   "sha256": "1b22f3eab19a1dbf1e3cc616d709a93da5bd9fd8c531df531fc6a5a1e856fd2e"
+  },
+  "linux": {
+   "file": "1.8/LetzteSchicht-Linux.tar.gz",
+   "size": 13324081,
+   "sha256": "b53c9fa960628b3dc3c57a2f4b5d2af1aea3917717c5225960c76c7494c3b07b"
+  }
+ }
+}
