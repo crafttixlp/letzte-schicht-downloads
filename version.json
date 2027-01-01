@@ -1,21 +1,21 @@
 {
- "version": "1.9",
- "note": "Test-Update: Die Versionsnummer steht jetzt im Hauptmenü",
+ "version": "1.10",
+ "note": "Im Hauptmenü kämpfen wieder zwei Spielfiguren gegen Zombies",
  "files": {
   "android": {
-   "file": "1.9/LetzteSchicht.apk",
-   "size": 13219572,
-   "sha256": "f5424091255f10b308a2f65e86599d80b11d63be486d4eab91468a9013fae339"
+   "file": "1.10/LetzteSchicht.apk",
+   "size": 13158132,
+   "sha256": "620b0cc919af3ae77a00b92b93ed8e6cf327a3160d80fe081ecf5aa3fd5e29cc"
   },
   "windows": {
-   "file": "1.9/LetzteSchicht.exe",
-   "size": 27265024,
-   "sha256": "c0b80f5cb4526e3b0a5a56cfd67392e17ad7a711aeb6f2e3d6a07ce03157abbb"
+   "file": "1.10/LetzteSchicht.exe",
+   "size": 27178496,
+   "sha256": "f58ba2a90ff145613d9291aa5258134b335a4f39156c2c8dc438b95135f398cf"
   },
   "linux": {
-   "file": "1.9/LetzteSchicht-Linux.tar.gz",
-   "size": 13324009,
-   "sha256": "82c78b1052442cd1475b0cf858771e5662d78395aa48d8d0bfa9af363e8a2a3b"
+   "file": "1.10/LetzteSchicht-Linux.tar.gz",
+   "size": 13257825,
+   "sha256": "5bf624e6e8d7eec87e364313f947773af027bd7ec4c6dd3a9dcaaad488216cdc"
   }
  }
 }
