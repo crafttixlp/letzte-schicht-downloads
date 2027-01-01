@@ -1,21 +1,21 @@
 {
- "version": "1.10",
- "note": "Im Hauptmenü kämpfen wieder zwei Spielfiguren gegen Zombies",
+ "version": "1.11",
+ "note": "Zusammen spielen übers Internet ohne eigenen Server: einfach den Raumcode weitergeben",
  "files": {
   "android": {
-   "file": "1.10/LetzteSchicht.apk",
-   "size": 13158132,
-   "sha256": "620b0cc919af3ae77a00b92b93ed8e6cf327a3160d80fe081ecf5aa3fd5e29cc"
+   "file": "1.11/LetzteSchicht.apk",
+   "size": 13162287,
+   "sha256": "70c3285627cb32e205dc4fb0fb967deb1d54b1148eece1a0c3cf79737963c895"
   },
   "windows": {
-   "file": "1.10/LetzteSchicht.exe",
-   "size": 27178496,
-   "sha256": "f58ba2a90ff145613d9291aa5258134b335a4f39156c2c8dc438b95135f398cf"
+   "file": "1.11/LetzteSchicht.exe",
+   "size": 27189248,
+   "sha256": "2fc6f0807859afb9da173e3474aed27fb510ea26c5aa8f1685ea264e3dac7044"
   },
   "linux": {
-   "file": "1.10/LetzteSchicht-Linux.tar.gz",
-   "size": 13257825,
-   "sha256": "5bf624e6e8d7eec87e364313f947773af027bd7ec4c6dd3a9dcaaad488216cdc"
+   "file": "1.11/LetzteSchicht-Linux.tar.gz",
+   "size": 13260405,
+   "sha256": "995bc8aafd41eafdd92e3053abe4ba8be6b4e39f5a04094904db795f309037aa"
   }
  }
 }
